@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="case" x2=".8" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#25736e"/><stop offset="1" stop-color="#123436"/>
+    </linearGradient>
+    <linearGradient id="knob" x2=".7" y2="1"><stop stop-color="#d2f8e9"/><stop offset="1" stop-color="#77c9b8"/></linearGradient>
+    <linearGradient id="key" x2="0" y2="1"><stop stop-color="#f6fff9"/><stop offset="1" stop-color="#c8e4d7"/></linearGradient>
+  </defs>
+  <rect x="99" y="108" width="826" height="826" rx="190" fill="#000" opacity=".16"/>
+  <rect x="99" y="96" width="826" height="826" rx="190" fill="url(#case)"/>
+  <circle cx="644" cy="379" r="142" fill="#0d3234"/>
+  <circle cx="644" cy="366" r="135" fill="url(#knob)"/>
+  <path d="m687 301 23-33" stroke="#215a58" stroke-width="17" stroke-linecap="round"/>
+  <g fill="#9cd3bf"><circle cx="246" cy="404" r="11"/><rect x="278" y="394" width="78" height="20" rx="10"/></g>
+  <g fill="#092b2c"><rect x="206" y="580" width="184" height="180" rx="36"/><rect x="420" y="580" width="184" height="180" rx="36"/><rect x="634" y="580" width="184" height="180" rx="36"/></g>
+  <g fill="url(#key)"><rect x="206" y="558" width="184" height="180" rx="36"/><rect x="420" y="558" width="184" height="180" rx="36"/><rect x="634" y="558" width="184" height="180" rx="36"/></g>
+</svg>
